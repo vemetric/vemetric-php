@@ -52,5 +52,6 @@ The client can be configured with the following options:
 $vemetric = new Vemetric([
   'token' => 'YOUR_PROJECT_TOKEN', // Required
   'host' => 'https://hub.vemetric.com', // Optional, defaults to https://hub.vemetric.com
+  'timeout' => 2.0, // Optional, request timeout in seconds (defaults to 2.0)
 ]);
 ```
